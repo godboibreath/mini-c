@@ -1,0 +1,13 @@
+[
+  {
+    "label": "Build & Debug C99",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/$ZED_STEM.bin",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "build": {
+      "command": "gcc",
+      "args": ["-g", "--std=c99", "$ZED_FILE", "-o", "$ZED_WORKTREE_ROOT/$ZED_STEM.bin", "-lm"]
+    }
+  }
+]

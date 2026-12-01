@@ -1,19 +1,19 @@
 [
     {
         "label": "Build ANSI C",
-        "command": "gcc --std=c89 \"$ZED_FILE\" -o \"$ZED_STEM\".bin && ./\"$ZED_STEM\".bin",
+        "command": "gcc --std=c89 \"$ZED_FILE\" -o \"$ZED_STEM\".bin -lm && ./\"$ZED_STEM\".bin",
         "reveal": "always",
         "use_new_terminal": false
     },
     {
         "label": "Build C99",
-        "command": "gcc --std=c99 \"$ZED_FILE\" -o \"$ZED_STEM\".bin && ./\"$ZED_STEM\".bin",
+        "command": "gcc --std=c99 \"$ZED_FILE\" -o \"$ZED_STEM\".bin -lm && ./\"$ZED_STEM\".bin",
         "reveal": "always",
         "use_new_terminal": false
     },
     {
         "label": "Build CLANG",
-        "command": "clang \"$ZED_FILE\" -o \"$ZED_STEM\".bin && ./\"$ZED_STEM\".bin",
+        "command": "clang \"$ZED_FILE\" -o \"$ZED_STEM\".bin -lm && ./\"$ZED_STEM\".bin",
         "reveal": "always",
         "use_new_terminal": false
     },
