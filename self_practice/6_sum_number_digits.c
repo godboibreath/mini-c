@@ -6,7 +6,13 @@
 int power(int, int);
 
 int main(void) {
-  int n = 123456; // 1 + 2 + 3 + 4 + 5 + 6 = 21
+  int n;
+  printf("n = ");
+  if(scanf("%d", &n) != 1) {
+      printf("Error input\n");
+      return 1;
+  }
+
   int s = 0;
 
   for (int i = 1; n > 0; i++) {
