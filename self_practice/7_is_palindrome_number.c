@@ -6,7 +6,7 @@
 #include <stdio.h>
 
 bool is_palindrome(int x) {
-  if (x < 0)
+  if (x < 0 || (x % 10 == 0 && x != 0))
     return false;
   int reverse = 0;
   while (x > reverse) {
@@ -17,6 +17,6 @@ bool is_palindrome(int x) {
 }
 
 int main(void) {
-  printf("%d\n", is_palindrome(1111));
+  printf("%d\n", is_palindrome(0));
   return 0;
 }
